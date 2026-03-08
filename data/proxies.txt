@@ -1,0 +1,6 @@
+# Add your proxies below, one per line.
+# Format: http://user:pass@host:port or http://host:port
+# Examples (these are ignored by the bot):
+# http://127.0.0.1:8080
+# http://user:password@1.2.3.4:5678
+

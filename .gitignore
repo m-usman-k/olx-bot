@@ -1,0 +1,23 @@
+# Python bytecode
+__pycache__
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Data storage
+monitors.json
+seen_posts.json
+
+# Local files
+response.html
+.idea/
+.vscode/
+*.log
